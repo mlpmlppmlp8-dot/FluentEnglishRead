@@ -1,0 +1,6 @@
+{
+  "name": "LexiPulse",
+  "description": "Immersive English learning app with live web article search, color highlighting, Youdao dictionary lookup, DeepSeek & Gemini AI tutor, system text-selection translation, and cloud-synced vocabulary flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

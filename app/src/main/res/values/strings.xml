@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">LexiPulse</string>
+    <string name="process_text_label">LexiPulse 查词翻译</string>
+    <string name="tab_discover">发现阅读</string>
+    <string name="tab_translate">有道翻译</string>
+    <string name="tab_coach">AI 教练</string>
+    <string name="tab_vault">词库闯关</string>
+    <string name="search_web_hint">全网搜索英文文章、科技、百科、名著…</string>
+    <string name="import_url_title">导入网页或粘贴英文阅读</string>
+    <string name="reader_tap_word_mode">点词查词</string>
+    <string name="reader_highlight_mode">荧光高亮</string>
+    <string name="reader_listen">朗读</string>
+    <string name="reader_stop_listen">停止</string>
+    <string name="reader_ai_quiz">AI 测验</string>
+    <string name="save_to_vocab">加入生词本</string>
+    <string name="saved_in_vocab">已收藏</string>
+    <string name="deepseek_analyze">DeepSeek 深度精析</string>
+    <string name="system_lookup_tip">系统划词已就绪：在浏览器或任意 App 选中英文，点击菜单中的「LexiPulse 查词翻译」即可浮窗秒查。</string>
+</resources>
